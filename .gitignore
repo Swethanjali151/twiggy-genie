@@ -1,0 +1,21 @@
+# dependencies
+node_modules/
+.pnpm-store/
+
+# next.js
+.next/
+out/
+build/
+
+# env / secrets
+.env
+.env.*
+!.env.example
+
+# logs / misc
+*.log
+.DS_Store
+.vercel/
+coverage/
+evals/results/*.local.json
+*.tsbuildinfo

@@ -1,0 +1,7 @@
+{
+  "default": "Something spicy under ₹300 that arrives in 30 minutes.",
+  "no_anchor": "South Indian under ₹300 please.",
+  "anaphora_without_antecedent": "Add a Masala Dosa from an open restaurant near me.",
+  "restaurant_ambiguous": "Pick the highest-rated open match.",
+  "restaurant_not_found": "Show top-rated open restaurants in my city instead."
+}
